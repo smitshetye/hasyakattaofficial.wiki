@@ -25,7 +25,7 @@ Follow Admin On :
 
 FacebooK @ : [smitshetye](https://www.facebook.com/smitshetye)
 Twitter @ : [ShetyeSmit](https://twitter.com/ShetyeSmit)
-Instagram @ : [_smit_shetye](https://www.instagram.com/_smit_shetye)
+Instagram @ : [_smit_shetye](https://www.instagram.com/smitshetye)
 Gmail @ : [smitshetye31@gmail.com](smitshetye31@gmail.com)
 
 
